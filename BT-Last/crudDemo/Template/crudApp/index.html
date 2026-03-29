@@ -1,0 +1,30 @@
+<html>
+    {% extends 'crudApp/Base.html' %}
+    {% csrf_token %}
+    {% block content %}
+    <h1>Student Details</h1>
+    <table border="2">
+        <thead>
+            <th>STUDENT NO</th>
+            <th>STUDENT NAME</th>
+            <th>STUDENT CLASS</th>
+            <th>STUDENT ADDRESS</th>
+            <th>ACTIONS</th>
+        </thead>
+        <tr>
+            {% for st in student %}
+            <td>{{st.SNo}}</td>
+            <td>{{st.SName}}</td>
+            <td>{{st.SClass}}</td>
+            <td>{{st.SAddress}}</td>
+            <td><a href="/student/update/{{st.id}}">UPDATE</a> &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="/student/delete/{{st.id}}">DELETE</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br><br><br><br>
+    <a href="/student/create"><button>ADD NEW STUDENT</button></a>
+    {% endblock %}
+
+
+</html>

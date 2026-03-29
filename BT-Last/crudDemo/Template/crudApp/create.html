@@ -1,0 +1,13 @@
+<html>
+     {% extends 'crudApp/Base.html' %}
+     {% block content %}
+     <h2>ADD NEW STUDENT INFORMATION HERE</h2>
+     <form action="" method="POST">
+        {{form.as_p}}
+        {% csrf_token %}
+        <input type="submit" value="ADD STUDENT">
+        
+     </form>
+
+     {% endblock %}
+</html>

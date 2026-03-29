@@ -1,0 +1,16 @@
+<html>
+     {% extends 'crudApp/Base.html' %}
+     {% block content %}
+     <h2>UPDATE STUDENT INFORMATION HERE</h2>
+     <form action="" method="POST">
+        Student No: <input type="text" name="SNo" value="{{st.SNo.}}"> <br><br>
+        Student Name: <input type="text" name="SName" value="{{st.SName.value}}"> <br><br>
+        Student Class: <input type="text" name="SClass" value="{{st.SClass.value}}"> <br><br>
+        Student Address: <input type="text" name="SAddress" value="{{st.SAddress.value}}"> <br><br>
+        {% csrf_token %}
+        <input type="submit" value="UPDATE STUDENT">
+        
+     </form>
+
+     {% endblock %}
+</html>
